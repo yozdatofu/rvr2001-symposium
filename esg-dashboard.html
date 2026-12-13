@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESG Dashboard | Navigating Complexity: Lessons in Sustainability Practice from a Healthcare Internship</title>
+<meta name="description" content="How I helped build a functioning ESG reporting dashboard, with an interactive emission scope activity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <nav class="bar" aria-label="Main">
+    <a class="brand" href="index.html"><span class="dot" aria-hidden="true"></span>Navigating Complexity</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <ul id="nav-links"><li><a href="index.html">Introduction</a></li><li><a href="overview.html">Internship Overview</a></li><li><a href="esg-dashboard.html" aria-current="page">ESG Dashboard</a></li><li><a href="case-study.html">Academic Case Study</a></li><li><a href="culture.html">Sustainable Culture Building</a></li><li><a href="takeaways.html">Takeaways</a></li></ul>
+  </nav>
+</header>
+<main id="main">
+
+<section class="slide bg-cream" aria-labelledby="esg-h">
+  <div class="wrap">
+    <h2 id="esg-h" class="slide-title">Building a functioning ESG reporting dashboard</h2>
+    <h3 class="subhead u">What is ESG Reporting?</h3>
+
+    <div class="flow" role="group" aria-label="How ESG reporting works today">
+      <div class="node a">Operations team input raw data (eg. waste data) into spreadsheet</div>
+      <div class="arr1"><svg width="56" height="20" viewBox="0 0 56 20" aria-hidden="true" focusable="false"><defs><marker id="ah2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#243849"/></marker></defs><line x1="2" y1="10" x2="50" y2="10" stroke="#243849" stroke-width="3" marker-end="url(#ah2)"/></svg></div>
+      <div class="node b">ERs retrieve data from spreadsheet</div>
+      <svg class="fan" width="92" height="312" viewBox="0 0 92 312" aria-hidden="true" focusable="false">
+  <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#243849"/></marker></defs>
+  <g stroke="#243849" stroke-width="3" fill="none">
+    <line x1="2" y1="156" x2="84" y2="48" marker-end="url(#ah)"/>
+    <line x1="2" y1="156" x2="84" y2="156" marker-end="url(#ah)"/>
+    <line x1="2" y1="156" x2="84" y2="264" marker-end="url(#ah)"/>
+  </g></svg>
+      <div class="outs">
+        <div class="node"><span>ERs upload data into National Environmental Agency portal</span></div>
+        <div class="node"><span>ERs process raw data <em>(eg. Petrol + Diesel = Scope 1 Emissions in CO<sub>2</sub> eq)</em></span></div>
+        <div class="node"><span>ERs visualise and analyse data</span></div>
+      </div>
+      <div class="manual"><svg class="arrow-down-red" viewBox="0 0 48 54" aria-hidden="true" focusable="false"><path d="M16 0h16v26h14L24 54 2 26h14z" fill="#c8202f"/></svg><div class="pill-red">Manual filtering + processing of raw data!</div></div>
+    </div>
+
+    <div class="widget w-scope" id="w-scope">
+      <p class="q" role="status" aria-live="polite"></p>
+      <div class="cols"></div>
+      <div class="tools">
+        <span class="lbl">Scopes:</span>
+        <div class="tags">
+          <div class="tag s1" data-s="1" tabindex="0" role="button">Scope 1</div>
+          <div class="tag s2" data-s="2" tabindex="0" role="button">Scope 2</div>
+        </div>
+        <div class="w-btns"><button class="go" id="scope-check" type="button">Check answers</button><button class="reset" id="scope-reset" type="button">Reset</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide bg-cream" aria-labelledby="auto-h">
+  <div class="wrap">
+    <h2 id="auto-h" class="slide-title">With the ESG dashboard automation&hellip;</h2>
+    <div class="pills">
+      <p class="pill">ERs can retrieve data easily, without manually searching thousands of rows of data</p>
+      <p class="pill">ERs spend less time processing raw data before analysis and visualisation</p>
+      <p class="pill">Less chance of manual errors during data transfers</p>
+    </div>
+    <div class="ba">
+      <figure class="before"><img src="images/dashboard-before.jpg" width="1400" height="712" alt="Before: a long spreadsheet of monthly data for each institution, with highlighted rows"><figcaption>Before</figcaption></figure>
+      <div class="big-arrow"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M6 22h30V8l22 24-22 24V42H6z" fill="#5a4f5e"/></svg></div>
+      <figure class="after"><img src="images/dashboard-after.jpg" width="1400" height="374" alt="After: a pivot table with Institution and Year slicers showing natural gas and town gas totals for SingHealth Tower"><figcaption>After</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="pager"><div class="wrap"><a class="prev" href="overview.html"><small>Previous</small><strong>&larr; Internship Overview</strong></a><a class="next" href="case-study.html"><small>Next</small><strong>Academic Case Study &rarr;</strong></a></div></div>
+  <p class="foot-note">Yasmin Binte Noh &middot; RVR2001: Sustainability Internship</p>
+</footer>
+<script src="site.js"></script>
+<script src="widgets.js"></script>
+</body>
+</html>
