@@ -349,3 +349,39 @@ body{overflow-wrap:break-word}
 @media (max-width:640px) {
   .flow-refined .manual-arrow { width:58px; height:96px; }
 }
+
+/* Fix oversized red arrow */
+
+.flow-refined .manual-arrow {
+  display: block;
+  width: 45px !important;
+  height: 75px !important;
+  max-width: 45px !important;
+  max-height: 75px !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  flex: 0 0 auto !important;
+  margin: 0 auto 6px !important;
+  object-fit: contain;
+  transform: none !important;
+}
+
+.flow-refined .manual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-top: 12px;
+  transform: none !important;
+}
+
+/* Keep arrow proportionate on mobile */
+@media (max-width: 640px) {
+  .flow-refined .manual-arrow {
+    width: 32px !important;
+    height: 55px !important;
+    max-width: 32px !important;
+    max-height: 55px !important;
+  }
+}
