@@ -26,23 +26,17 @@
     <h2 id="esg-h" class="slide-title">Building a functioning ESG reporting dashboard</h2>
     <h3 class="subhead u">What is ESG Reporting?</h3>
 
-    <div class="flow" role="group" aria-label="How ESG reporting works today">
-      <div class="node a">Operations team input raw data (eg. waste data) into spreadsheet</div>
-      <div class="arr1"><svg width="56" height="20" viewBox="0 0 56 20" aria-hidden="true" focusable="false"><defs><marker id="ah2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#243849"/></marker></defs><line x1="2" y1="10" x2="50" y2="10" stroke="#243849" stroke-width="3" marker-end="url(#ah2)"/></svg></div>
-      <div class="node b">ERs retrieve data from spreadsheet</div>
-      <svg class="fan" width="92" height="312" viewBox="0 0 92 312" aria-hidden="true" focusable="false">
-  <defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#243849"/></marker></defs>
-  <g stroke="#243849" stroke-width="3" fill="none">
-    <line x1="2" y1="156" x2="84" y2="48" marker-end="url(#ah)"/>
-    <line x1="2" y1="156" x2="84" y2="156" marker-end="url(#ah)"/>
-    <line x1="2" y1="156" x2="84" y2="264" marker-end="url(#ah)"/>
-  </g></svg>
+    <div class="flow flow-refined" role="group" aria-label="ESG reporting workflow: raw data collection, manual retrieval and three reporting activities">
+      <div class="node a">Operations team input raw data <span class="node-detail">(e.g. waste data) into spreadsheets</span></div>
+      <div class="arr1" aria-hidden="true"><span class="connector-right"></span></div>
+      <div class="node b">ERs retrieve data <span class="node-detail">from spreadsheets</span></div>
+      <div class="fan" aria-hidden="true"><span class="fan-trunk"></span><span class="fan-line top"></span><span class="fan-line middle"></span><span class="fan-line bottom"></span></div>
       <div class="outs">
-        <div class="node"><span>ERs upload data into National Environmental Agency portal</span></div>
-        <div class="node"><span>ERs process raw data <em>(eg. Petrol + Diesel = Scope 1 Emissions in CO<sub>2</sub> eq)</em></span></div>
-        <div class="node"><span>ERs visualise and analyse data</span></div>
+        <div class="node">ERs upload data to the National Environment Agency portal</div>
+        <div class="node">ERs process raw data <span class="node-detail">(e.g. fuel consumption into Scope 1 emissions in CO₂e)</span></div>
+        <div class="node">ERs visualise and analyse data</div>
       </div>
-      <div class="manual"><svg class="arrow-down-red" viewBox="0 0 48 54" aria-hidden="true" focusable="false"><path d="M16 0h16v26h14L24 54 2 26h14z" fill="#c8202f"/></svg><div class="pill-red">Manual filtering + processing of raw data!</div></div>
+      <div class="manual"><span class="manual-arrow" aria-hidden="true">↓</span><div class="pill-red">Manual filtering and processing of raw data</div></div>
     </div>
 
     <div class="widget w-scope" id="w-scope">
